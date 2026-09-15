@@ -81,6 +81,15 @@ Use the returned access token in this header:
 
 - `X-Access-Token: Bearer <access_token>`
 
+### Token handling
+
+Treat authentication responses and tokens as private runtime data.
+
+- Do not print raw responses from `/auth/email/verify`.
+- Do not display, log, or include `access_token`, `refresh_token`, or authorization headers in terminal output or generated profiles.
+- Parse and store tokens privately, then report only non-sensitive outcomes such as authentication success, `ProfileID`, profile URL, and submission status.
+- Show a token only when the user explicitly asks for that exact secret.
+
 Recommended headers:
 
 - `Content-Type: application/json`

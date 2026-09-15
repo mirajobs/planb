@@ -222,6 +222,8 @@ If the task includes submission, follow [`SUBMIT.md`](./SUBMIT.md) and return:
 
 Do not include secrets or tokens in the final output.
 
+During submission, also keep secrets out of intermediate output: never print raw authentication responses, access tokens, refresh tokens, or authorization headers unless the user explicitly requests them.
+
 Do not include:
 - explanations
 - commentary
